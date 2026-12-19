@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Exemple de boutique catalogue : fiches produits, parcours clair sur téléphone, commande ou devis, téléphone visible, sans paiement en ligne. Démonstration EVLE-Création.">
+  <title>Catalogue Loire à Nevers — exemple de boutique | EVLE-Création</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+  <p class="bandeau-demo">
+    Exemple de boutique catalogue réalisé par EVLE-Création.
+    Ce n’est pas le site d’un client réel. Aucun paiement en ligne n’est proposé.
+    <a href="https://evle-dev.fr/">Retour au site EVLE-Création</a>
+  </p>
+
+  <header class="entete">
+    <div class="entete__inner">
+      <a class="marque" href="./index.html">
+        <span class="marque__nom">Catalogue Loire</span>
+        <span class="marque__metier">Boutique · Nevers</span>
+      </a>
+      <nav class="nav" aria-label="Navigation principale">
+        <a href="./index.html" aria-current="page">Catalogue</a>
+        <a href="#commande">Commander</a>
+      </nav>
+      <a class="btn-appel" href="tel:+33746196409">
+        Appeler le 07 46 19 64 09
+      </a>
+    </div>
+  </header>
+
+  <main id="contenu">
+    <section class="hero" aria-labelledby="titre-principal">
+      <p class="hero__surtitre">Boutique catalogue</p>
+      <h1 id="titre-principal">Un catalogue lisible jusqu’à la commande ou au devis</h1>
+      <p class="hero__texte">
+        Le visiteur ouvre une fiche, lit le produit, puis appelle ou envoie une demande.
+        Aucun paiement en ligne n’est proposé sur cet exemple.
+      </p>
+      <dl class="hero__infos">
+        <div>
+          <dt>Commerce</dt>
+          <dd>Catalogue</dd>
+        </div>
+        <div>
+          <dt>Ville</dt>
+          <dd>Nevers</dd>
+        </div>
+        <div>
+          <dt>Offre</dt>
+          <dd>Boutique dès 1 200 €</dd>
+        </div>
+      </dl>
+      <div class="hero__actions">
+        <a class="btn-appel btn-appel--large" href="tel:+33746196409">Appeler maintenant</a>
+        <a class="btn-secondaire" href="#catalogue">Voir le catalogue</a>
+      </div>
+    </section>
+
+    <section class="section section--fond" id="catalogue" aria-labelledby="titre-catalogue">
+      <h2 id="titre-catalogue">Catalogue</h2>
+      <p class="section__intro">Chaque produit a sa fiche. Les prix sont ceux de la démonstration. Aucune adresse de rue n’est publiée.</p>
+      <ul class="cartes">
+        <li class="carte">
+          <p class="carte__meta">Fiche produit</p>
+          <h3>Coffret découverte</h3>
+          <p>Assortiment de produits locaux, à commander puis à retirer.</p>
+          <p class="prix">18 €</p>
+          <a class="carte__lien" href="./produit-coffret.html">Voir la fiche</a>
+        </li>
+        <li class="carte">
+          <p class="carte__meta">Fiche produit</p>
+          <h3>Panier semaine</h3>
+          <p>Sélection pour plusieurs repas, préparée après la demande.</p>
+          <p class="prix">28 €</p>
+          <a class="carte__lien" href="./produit-panier.html">Voir la fiche</a>
+        </li>
+        <li class="carte">
+          <p class="carte__meta">Fiche prestation</p>
+          <h3>Composition sur demande</h3>
+          <p>Le client décrit le besoin. Le commerce répond par un devis.</p>
+          <a class="carte__lien" href="./produit-composition.html">Voir la fiche</a>
+        </li>
+      </ul>
+    </section>
+
+    <section class="section" id="offre" aria-labelledby="titre-offre">
+      <h2 id="titre-offre">Boutique à partir de 1 200 €</h2>
+      <ul class="liste">
+        <li>Catalogue et fiches produits ou prestations.</li>
+        <li>Parcours clair sur téléphone.</li>
+        <li>Commande ou demande de devis.</li>
+        <li>Téléphone visible pour appeler.</li>
+      </ul>
+      <p>Non inclus : paiement en ligne, sauf s’il est prévu au devis ; photos produits et gestion de stock avancée ; publicité payante.</p>
+    </section>
+
+    <section class="section section--fond" id="commande" aria-labelledby="titre-commande">
+      <h2 id="titre-commande">Commande ou demande de devis</h2>
+      <p class="section__intro">
+        Indiquez le produit souhaité. Vous pouvez aussi appeler le
+        <a href="tel:+33746196409">07 46 19 64 09</a>.
+        Aucun paiement en ligne n’est proposé.
+      </p>
+
+      <form class="formulaire" id="formulaire-commande" novalidate>
+        <div class="champ">
+          <label for="nom">Nom</label>
+          <input id="nom" name="nom" type="text" autocomplete="name" required>
+          <p class="erreur" id="erreur-nom" hidden></p>
+        </div>
+        <div class="champ">
+          <label for="telephone">Téléphone</label>
+          <input id="telephone" name="telephone" type="tel" autocomplete="tel" required>
+          <p class="erreur" id="erreur-telephone" hidden></p>
+        </div>
+        <div class="champ">
+          <label for="email">E-mail</label>
+          <input id="email" name="email" type="email" autocomplete="email" required>
+          <p class="erreur" id="erreur-email" hidden></p>
+        </div>
+        <div class="champ">
+          <label for="produit">Produit ou prestation</label>
+          <select id="produit" name="produit" required>
+            <option value="">Choisir</option>
+            <option>Coffret découverte</option>
+            <option>Panier semaine</option>
+            <option>Composition sur demande</option>
+          </select>
+          <p class="erreur" id="erreur-produit" hidden></p>
+        </div>
+        <div class="champ">
+          <label for="demande">Type de demande</label>
+          <select id="demande" name="demande" required>
+            <option value="">Choisir</option>
+            <option>Commande</option>
+            <option>Demande de devis</option>
+          </select>
+          <p class="erreur" id="erreur-demande" hidden></p>
+        </div>
+        <div class="champ">
+          <label for="message">Votre message</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+          <p class="erreur" id="erreur-message" hidden></p>
+        </div>
+        <button class="btn-appel btn-appel--large" type="submit">Envoyer la commande ou le devis</button>
+        <p class="formulaire__note">
+          Sur cet exemple, la demande part vers EVLE-Création, pour montrer le fonctionnement du formulaire.
+        </p>
+        <p class="succes" id="message-succes" hidden>
+          Votre demande a été envoyée. Vous pouvez aussi appeler le 07 46 19 64 09.
+        </p>
+        <p class="erreur" id="message-envoi" hidden></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="pied">
+    <p><strong>EVLE-Création</strong> — boutique à partir de 1 200 €</p>
+    <p>Téléphone : <a href="tel:+33746196409">07 46 19 64 09</a></p>
+    <p>E-mail : <a href="mailto:williams@evle-dev.fr">williams@evle-dev.fr</a></p>
+    <p><a href="https://evle-dev.fr/">https://evle-dev.fr</a></p>
+    <p class="pied__mention">Exemple de démonstration. Aucun avis client n’est affiché. Aucun paiement en ligne n’est proposé.</p>
+  </footer>
+
+  <a class="appel-fixe" href="tel:+33746196409">Appeler le 07 46 19 64 09</a>
+
+  <script src="./script.js"></script>
+</body>
+</html>
